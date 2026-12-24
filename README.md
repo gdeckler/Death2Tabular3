@@ -2,7 +2,7 @@
 
 **Windows x64 · Desktop editor and command-line tools · 3.0.0**
 
-[Download Setup.exe](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.0/Setup.exe) · [Release notes](https://github.com/gdeckler/Death2Tabular3/releases/tag/v3.0.0) · [Get a license](https://death2software.com) · [Send feedback](https://github.com/gdeckler/Death2Tabular3/issues)
+[Download Guided Learning for 3.0.0 (ZIP)](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.0/GuidedLearning_3.0.0.zip) · [Download Setup.exe](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.0/Setup.exe) · [Release notes](https://github.com/gdeckler/Death2Tabular3/releases/tag/v3.0.0) · [Get a license](https://death2software.com) · [Send feedback](https://github.com/gdeckler/Death2Tabular3/issues)
 
 Edit Power BI and Analysis Services tabular models, write and debug DAX, review model changes and automate checks with the CLI. Installation starts a 60-day trial. A perpetual license activates offline.
 
