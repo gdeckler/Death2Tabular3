@@ -1,5 +1,7 @@
 # Death 2 Tabular 3
 
+[Compare Death 2 Tabular 3 with Tabular Editor 3 editions](Feature-Comparison.md)
+
 **Windows x64 · Desktop editor and command-line tools · 3.0.0**
 
 [Download Guided Learning for 3.0.0 (ZIP)](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.0/GuidedLearning_3.0.0.zip) · [Download Setup.exe](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.0/Setup.exe) · [Release notes](https://github.com/gdeckler/Death2Tabular3/releases/tag/v3.0.0) · [Get a license](https://death2software.com) · [Send feedback](https://github.com/gdeckler/Death2Tabular3/issues)
