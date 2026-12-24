@@ -1,0 +1,93 @@
+ID,Area,Scope,Status,DesktopObservation,EvidenceVersion,RelatedID,AcceptanceCheck
+G01,Capture the incoming compatibility baseline,Original Baseline,Offline baseline,,2.0.339,,
+G02,Session identity and atomic edits,Original Baseline,Offline baseline,,2.0.339,,
+G03,Capability and job broker,Original Baseline,Offline baseline,,2.0.339,,
+W01,Documents and work areas,Original Parity,Complete,,2.0.339,,
+W02,Preferences and keyboard routing,Original Parity,Complete,,2.0.339,,
+W03,"Selection, explorer and properties",Original Parity,Complete,,2.0.339,,
+W04,Change review and restoration,Original Parity,Complete,,2.0.339,,
+W05,"Find, replace and diagnostics",Original Parity,Complete,,2.0.339,,
+D01,DAX syntax and binding service,Original Parity,Complete,,2.0.339,,
+D02,Shared expression editor,Original Parity,Complete,,2.0.339,,
+D03,Multi-object DAX scripts,Original Parity,Complete,,2.0.339,,
+D04,Code actions and refactoring,Original Parity,Complete,,2.0.339,,
+Q01,Query documents and grids,Original Parity,Complete,,2.0.339,,
+Q02,Identity-scoped data access,Original Parity,Complete,,2.0.339,,
+Q03,Table preview,Original Parity,Complete,,2.0.339,,
+Q04,Pivot analysis,Original Parity,Complete,,2.0.339,,
+Q05,Engine statistics,Original Parity,Complete,,2.0.339,,
+B01,Built-in analyzer collection,Original Parity,Complete,,2.0.339,,
+M01,Diagrams,Original Parity,Complete,,2.0.339,,
+M02,Perspective and translation matrices,Original Parity,Complete,,2.0.339,,
+M03,Security and advanced modeling,Original Parity,Complete,,2.0.339,,
+F01,Model file fidelity and object export,Original Parity,Complete,,2.0.339,,
+F02,Per-object TMDL,Original Parity,Complete,,2.0.339,,
+F03,Fabric project envelope,Original Parity,Complete,,2.0.339,,
+F04,External change handling,Original Parity,Complete,,2.0.339,,
+L01,Workspace database binding,Original Parity,Complete,,2.0.339,,
+L02,Deployment and backup,Original Parity,Complete,,2.0.339,,
+R01,Processing queue and progress,Original Parity,Complete,,2.0.339,,
+R02,Advanced refresh and temporary overrides,Original Parity,Complete,,2.0.339,,
+R03,Incremental refresh policy lifecycle,Original Parity,Complete,,2.0.339,,
+I01,Import and schema reconciliation,Original Parity,Complete,,2.0.339,,
+I02,Additional source adapters,Original Parity,Complete,,2.0.339,,
+I03,"Fabric, Direct Lake and composite models",Original Parity,Complete,,2.0.339,,
+N01,DAX functions and namespaces,Original Parity,Complete,,2.0.339,,
+N02,DAX packages,Original Parity,Complete,,2.0.339,,
+N03,Calendars and context-sensitive columns,Original Parity,Complete,,2.0.339,,
+S01,C# documents and macros,Original Parity,Complete,,2.0.339,,
+S02,Headless commands,Original Parity,Complete,,2.0.339,,
+X01,Measure debugger,Original Parity,Complete,,2.0.339,,
+X02,External optimization,Original Parity,Complete,,2.0.339,,
+X03,Metric view translation preview,Original Parity,Complete,,2.0.339,,
+X04,Assistant and audit preview,Original Parity,Complete,,2.0.339,,
+X05,Local MCP integration,Original Parity,Complete,,2.0.339,,
+FUT-001,Trace model changes to report visuals,Original Enhancement,Production checklist 5/5 (100%),"Life in Europe blank measure inventory returned 208 visuals, 143 matches and 150 gaps.",2.0.339,,
+FUT-002,Merge model changes at the property level,Original Enhancement,Production checklist 5/5 (100%),Active relationship removal off by default. Empty preview rejected.,2.0.339,,
+FUT-003,Measure whether business tests detect incorrect DAX,Original Enhancement,Production checklist 5/5 (100%),Live SSAS and native Fabric each detected two changes and preserved one control.,2.0.339,,
+FUT-004,Compare paired DAX performance with correctness checks,Original Enhancement,Production checklist 5/5 (100%),SSAS 10 pairs verified two groups on every read. Fabric 5 pairs verified three groups on every read in 2.0.339.,2.0.339,,
+FUT-005,Publish a portable column lineage preview,Original Enhancement,Production checklist 5/5 (100%),Redaction enabled by default. Empty trace rejected.,2.0.339,,
+FUT-006,Annotate only newly introduced model findings in code review,Original Enhancement,Integrated · packaged local CI passed,Empty comparison rejected.,2.0.339,,
+RC-001,Automatic GitHub updates,Original Stabilization,Passed installed migration,Installed 2.0.346 verified 2.0.347 at startup. Check again in 2.0.347 verified 3.0.0 after publication. Both setup handoffs succeeded. All six cached hashes matched published assets. Installed 3.0.0 reported no newer release.,3.0.0,,
+RC-002,Self-signed installer,Original Stabilization,Passed,"Isolated install, upgrade, rollback, uninstall, shortcut, associations and Power BI manifest tests passed. Pinned SHA-256 Authenticode verified for companion, desktop, CLI, uninstaller and setup. Installed for all accounts. Both installed executable hashes match. Power BI tool path and arguments verified.",3.0.0,,
+RC-003,Packaged review CLI,Original Stabilization,Passed,Production CLI recognized the original entitlement. Test-ReviewCI passed 28 cases. Both mixed BIM and TMDL tests passed.,3.0.0,,
+RC-004,Desktop UI,Original Stabilization,Passed,683 normal desktop tests passed with 44 ignored. Isolated K1 desktop test passed separately. Manual and Feedback and Get License tests passed. Installed UI confirmed F1 guide 3.0.0 and both Help menu links.,3.0.0,,
+RC-005,SSAS,Original Stabilization,Passed,Local SSAS read returned the expected total of 30. Exit 0.,3.0.0,,
+RC-006,Fabric,Original Stabilization,Passed,Fabric hybrid model. Five paired runs with stable data and identity. Exit 0.,3.0.0,,
+RC-007,Production licensing,Original Stabilization,Passed installed migration,"The same masked production serial persisted on installed 2.0.346, 2.0.347 and 3.0.0. Production CLI check and offline fixture checks passed. Separate profile not exercised.",3.0.0,,
+A01,Connect to an open Power BI Desktop model,3.0.1 audit,Yes,3.0.0 registration and launch arguments checked.,3.0.0,Q01,Launch from a disposable PBIX and verify the selected catalog.
+A02,Edit BIM files and TMDL folders offline,3.0.1 audit,Yes,3.0.0 manual and original F01 scope. ,3.0.0,F01,"Save and reopen both BIM and TMDL. Compare object names, types and formulas."
+A03,Connect to Power BI Premium Per User via XMLA,3.0.1 audit,Yes,Power BI XMLA connection path. Owner confirmed service testing without specifying every SKU.,3.0.0,Q02,Confirm a known result in a PPU workspace.
+A04,Connect to Fabric or Power BI Premium capacity via XMLA,3.0.1 audit,Yes,Owner confirmed Fabric and service models. RC-006 recorded five stable Fabric pairs.,3.0.0,Q02,Repeat on a representative model after authentication changes.
+A05,"SQL Server Analysis Services (SSAS) Tabular, Developer or Standard",3.0.1 audit,Yes,Owner confirmed SSAS Standard. RC-005 recorded a local query without edition metadata.,3.0.0,Q02,Keep edition and result in future test receipts.
+A06,"SSAS Tabular, Enterprise",3.0.1 audit,Yes,Owner confirmed SSAS Enterprise. Scope is connectivity.,3.0.0,Q02,Record edition and known result on next regression.
+A07,"Azure Analysis Services, Developer or Basic",3.0.1 audit,Implemented,"AnalysisLogin.cs, ipc.rs and deploy_editor.rs. Both offline cloud routing checks passed.",3.0.0,Q02,"On AAS Developer or Basic sign in, list catalogs, open, query a known total and reconnect. Respect Basic restrictions."
+A08,"Azure Analysis Services, Standard",3.0.1 audit,Implemented,The same AAS endpoint handling applies. No live Standard receipt.,3.0.0,Q02,Repeat the read checks on Standard. Test write and reopen separately on a disposable catalog.
+A09,Synchronize a local project with a development database,3.0.1 audit,Limited,external.rs and WorkspacePublish.cs. Offline target drift and recovery checks passed. UI labels sync experimental.,3.0.0,L01,"Link a test catalog, save and sync twice, induce drift, reconcile and confirm identical revisions."
+A10,Deploy to a supported Power BI workspace,3.0.1 audit,Yes,PowerBiWorkspaces.cs and Deployments.cs. Service read tests alone do not prove write access.,3.0.0,L02,Verify create and reopen on an authorized disposable XMLA target.
+A11,Edit Direct Lake tables,3.0.1 audit,Limited,FabricReview.cs supports entity additions with compatibility and identity guards. AT-I03 offline fixtures passed.,3.0.0,I03,"On writable Direct Lake bind an entity, change a mapping, save, reopen and verify lineage and query results. Reject mismatched identities."
+A12,"Edit measures, columns and relationships",3.0.1 audit,Yes,3.0.0 manual and original W03 scope. ,3.0.0,W03,Change a measure and a relationship in a copy. Undo both and confirm the original model.
+A13,DAX completion and syntax assistance,3.0.1 audit,Yes,3.0.0 manual and original D02 scope. ,3.0.0,D02,Exercise 4. Confirm functions and model names complete in a fresh query.
+A14,Execute DAX queries and inspect result grids,3.0.1 audit,Yes,3.0.0 manual and original Q01 scope. ,3.0.0,Q01,Exercise 19. Verify separate grids and a rerun after editing.
+A15,Debug DAX expressions,3.0.1 audit,Yes,3.0.0 manual and original X01 scope. ,3.0.0,X01,"Exercises 5 and 6. Step, inspect a watch and stop at a breakpoint."
+A16,Edit multiple measures in a DAX script,3.0.1 audit,Yes,3.0.0 manual and original D03 scope. ,3.0.0,D03,Exercise 8. Apply a script and undo the batch.
+A17,Work with DAX user-defined functions,3.0.1 audit,Yes,3.0.0 manual and original N01 scope. ,3.0.0,N01,Create and invoke a function on a supported engine. Confirm the expected result.
+A18,Manage DAX packages,3.0.1 audit,Limited,DaxLibrary.cs and dax_library.rs. AT-N02 offline catalog tests passed.,3.0.0,N02,"Verify online search, dependency install, upgrade with local changes and removal retaining shared dependencies."
+A19,Explore DAX object dependencies,3.0.1 audit,Yes,3.0.0 manual and original D01 scope. ,3.0.0,D01,Exercise 3. Verify both dependency directions and peek definition.
+A20,Inspect relationships in diagrams,3.0.1 audit,Yes,3.0.0 manual and original M01 scope. ,3.0.0,M01,Exercise 10. Check both relationship endpoints against the model.
+A21,Edit perspectives and translations on eligible models,3.0.1 audit,Yes,3.0.0 manual and original M02 scope. ,3.0.0,M02,Exercise 12. Compare a translation and perspective membership after reopening.
+A22,Preview table data and explore pivot grids,3.0.1 audit,Yes,3.0.0 manual and original Q03 scope. ,3.0.0,Q03,Exercises 13 and 14. Verify projected column order and pivot layout.
+A23,Run Best Practice Analyzer rules,3.0.1 audit,Yes,3.0.0 manual and original B01 scope. ,3.0.0,B01,Exercise 9. Verify rule selection and finding navigation.
+A24,Run C# scripts and macros,3.0.1 audit,Yes,3.0.0 manual and original S01 scope. ,3.0.0,S01,Exercise 15. Also record a macro and replay it in a disposable model.
+A25,Refresh with temporary overrides,3.0.1 audit,Yes,3.0.0 manual and original R02 scope. ,3.0.0,R02,Apply a temporary override on a disposable model and verify the saved source is unchanged.
+A26,Automatic metadata backup on live save and replacement deployment when configured,3.0.1 audit,Yes,main.rs passes the backup preference. LocalModels.cs and Deployments.cs call MetadataBackup.Write. AT-L02-003 passed.,3.0.0,L02,With folder configured verify both pre-change ZIPs reload. Confirm an unwritable destination blocks replacement.
+A27,Import Databricks metric view definitions,3.0.1 audit,Limited,MetricView.cs and lab.rs. AT-X03 covers local translation and import.,3.0.0,X03,"Verify catalog discovery, supported joins and aggregates against a live source. Reject unsupported expressions before import."
+A28,Built-in assistant connected to an external AI provider,3.0.1 audit,No,AssistantReview.cs and review_lab.rs explicitly use the offline simulator. AT-X04 covers simulation.,3.0.0,X04,"Require opt-in provider connection, scoped request, approval, rejection and durable audit without exposed credentials."
+A29,Local Model Context Protocol (MCP) server,3.0.1 audit,Yes,AT-X05 disposable loopback tests passed.,3.0.0,X05,Verify a permitted operation and reject an unauthorized operation.
+A30,Central AI provider and MCP tool restrictions,3.0.1 audit,Unverified,Local MCP grants are documented. No centrally enforced policy verified.,3.0.0,X05,Enforce an administrator tool and provider restriction across accounts and restarts. Verify user settings cannot override it.
+A31,28. Trace a measure through a local PBIR report to affected visuals,3.0.1 audit,Yes,"3.0.0 manual and original FUT-001 scope. Life in Europe blank measure inventory returned 208 visuals, 143 matches and 150 gaps.",3.0.0,FUT-001,Repeat guided exercise 28.
+A32,29. Preview a three-way BIM merge from a common base and two revisions,3.0.1 audit,Yes,3.0.0 manual and original FUT-002 scope. Active relationship removal off by default. Empty preview rejected.,3.0.0,FUT-002,Repeat guided exercise 29.
+A33,30. Test whether expected results catch an intentionally changed aggregate,3.0.1 audit,Yes,3.0.0 manual and original FUT-003 scope. Live SSAS and native Fabric each detected two changes and preserved one control.,3.0.0,FUT-003,Repeat guided exercise 30.
+A34,31. Alternate timed DAX pairs and check that results agree,3.0.1 audit,Yes,3.0.0 manual and original FUT-004 scope. SSAS 10 pairs verified two groups on every read. Fabric 5 pairs verified three groups on every read in 2.0.339.,3.0.0,FUT-004,Repeat guided exercise 31.
+A35,32. Trace supported Power Query M expressions to physical source columns,3.0.1 audit,Yes,3.0.0 manual and original FUT-005 scope. Redaction enabled by default. Empty trace rejected.,3.0.0,FUT-005,Repeat guided exercise 32.
+A36,33. Compare saved revisions and export newly introduced findings as SARIF,3.0.1 audit,Yes,3.0.0 manual and original FUT-006 scope. Empty comparison rejected.,3.0.0,FUT-006,Repeat guided exercise 33.

@@ -2,9 +2,13 @@
 
 Compare **Tabular Editor 3** Desktop, Business and Enterprise with **Death 2 Tabular 3.0.0** for Windows. The first three columns use [Tabular Editor’s edition guide](https://docs.tabulareditor.com/en/getting-started/editions.html). The last column covers the [3.0.0 release](https://github.com/gdeckler/Death2Tabular3/releases/tag/v3.0.0).
 
+**3.0.1 parity audit of the shipped 3.0.0 application** · [Feature tracking register](feature-register.csv)
+
+The register preserves the original acceptance results and adds one audit record per comparison row, A01–A36 in table order. This is a documentation review of 3.0.0, not a new binary release. The 36 workflows include 28 marked Yes, four Limited, two Implemented pending live tests, one No and one Unverified. These counts describe coverage, not a weighted parity score.
+
 **Start with where your model lives.** All four products can connect to Power BI Desktop. For a shared Fabric capacity, the choices in this table are Tabular Editor Enterprise and Death 2 Tabular 3. If you work with local BIM or TMDL files, Tabular Editor Business is also an option, subject to the model restrictions below.
 
-**Yes** means the named workflow is included. **Limited** means the scope differs as explained below. **No** indicates a documented edition exclusion. **Unverified** means we could not confirm that specific built-in workflow. Custom scripts, add-ons and separate products are outside this comparison.
+**Yes** means the named workflow is included. **Limited** means the scope differs as explained below. **No** indicates a documented exclusion or confirmed absence. **Implemented** means the client path exists and passed offline checks, with a live environment test pending. **Unverified** means we could not confirm that specific built-in workflow. Custom scripts, add-ons and separate products are outside this comparison.
 
 ## Model sources and deployment
 
@@ -15,15 +19,18 @@ Compare **Tabular Editor 3** Desktop, Business and Enterprise with **Death 2 Tab
 | Connect to Power BI Premium Per User via XMLA | No | Yes | Yes | Yes |
 | Connect to Fabric or Power BI Premium capacity via XMLA | No | No | Yes | Yes |
 | SQL Server Analysis Services (SSAS) Tabular, Developer or Standard | No | Limited | Yes | Yes |
-| SSAS Tabular, Enterprise | No | No | Yes | Unverified |
-| Azure Analysis Services, Developer or Basic | No | Limited | Yes | Unverified |
-| Azure Analysis Services, Standard | No | No | Yes | Unverified |
+| SSAS Tabular, Enterprise | No | No | Yes | Yes |
+| Azure Analysis Services, Developer or Basic | No | Limited | Yes | Implemented |
+| Azure Analysis Services, Standard | No | No | Yes | Implemented |
 | Synchronize a local project with a development database | No | Limited | Yes | Limited |
 | Deploy to a supported Power BI workspace | No | Yes | Yes | Yes |
 | Edit Direct Lake tables | No | No | Yes | Limited |
 
 - **TE Business** supports eligible files and development databases. Analysis Services models with perspectives or multiple partitions per table require Enterprise. The vendor lists exceptions for Power BI Desktop and Premium Per User.
-- **Death 2 Tabular** supports local SSAS Tabular and Power BI XMLA connections. The SSAS row describes the connection workflow. We have not certified every server edition. Workspace synchronization targets an existing development catalog and is experimental. Fabric and composite review can inspect Direct Lake metadata. Full Direct Lake authoring is unverified.
+- **Confirmed connections.** The project owner reports live tests with SSAS Standard and Enterprise, Fabric capacities and semantic models in the Power BI service. The 3.0.0 release checks also recorded a local SSAS query and paired queries against a Fabric hybrid model. These tests establish connectivity for the tested scenarios. They do not cover every SKU, identity or write operation.
+- **Azure Analysis Services (AAS).** The desktop and companion recognize `asazure://` addresses and route Microsoft Entra authentication. The cloud connection tests passed offline. No live AAS session was documented. Test sign-in, catalog discovery, model open, a known DAX result and reconnect on a real endpoint. Verify writes separately in a disposable database. [Microsoft’s connection guide](https://learn.microsoft.com/en-us/azure/analysis-services/analysis-services-connect) explains endpoint naming. [Basic tier](https://learn.microsoft.com/en-us/azure/analysis-services/analysis-services-overview) excludes perspectives, multiple partitions and DirectQuery.
+- **Workspace sync.** Death 2 Tabular links an existing development catalog and tracks pending revisions. The UI marks this workflow experimental. Verify drift detection, recovery and repeat synchronization before relying on it for routine publication.
+- **Direct Lake.** The editor validates source identities and supports adding an entity partition to a compatible writable model. Offline mapping checks and a live hybrid-table query do not establish the full Direct Lake edit and deployment cycle.
 - **All products** depend on the Microsoft service tier, enabled endpoints, compatibility level and user permissions. A successful connection does not guarantee deployment or refresh rights.
 
 ## Editing and analysis
@@ -46,13 +53,17 @@ These rows apply once the edition can open the model. A live query, preview or p
 | Run Best Practice Analyzer rules | Yes | Yes | Yes | Yes |
 | Run C# scripts and macros | Yes | Yes | Yes | Yes |
 | Refresh with temporary overrides | No | Yes | Yes | Yes |
-| Automatic metadata backup on both save and deployment | No | Yes | Yes | Limited |
-| Import Databricks metric views through Semantic Bridge | No | No | Yes | Limited |
-| AI assistant connected to a model provider | Yes | Yes | Yes | Limited |
+| Automatic metadata backup on live save and replacement deployment when configured | No | Yes | Yes | Yes |
+| Import Databricks metric view definitions | No | No | Yes | Limited |
+| Built-in assistant connected to an external AI provider | Yes | Yes | Yes | No |
 | Local Model Context Protocol (MCP) server | Yes | Yes | Yes | Yes |
 | Central AI provider and MCP tool restrictions | No | No | Yes | Unverified |
 
-Death 2 Tabular provides package tools and a metric view translation preview. Compatibility with Tabular Editor’s package manager and full Semantic Bridge import is unverified. Death 2 Tabular supports backup and recovery for selected file and deployment operations. Its offline assistant simulates proposals. The local MCP listener is optional. The DAX debugger can trace expressions offline, while data-dependent values require live evaluation. Shared feature names do not imply identical APIs, supported expressions or script compatibility.
+- **Backups.** Choose a backup folder first. Live save and replacement deployment write and verify metadata for the existing target before replacing it. A new database has no prior version to back up. The archive excludes data rows.
+- **DAX packages.** The offline catalog supports version selection, dependency checks, conflict decisions and removal. Online registry discovery and updates are outside this evidence.
+- **Metric views.** The importer accepts a subset of YAML or a catalog JSON snapshot and previews translated objects. Live Databricks catalog discovery and full Semantic Bridge compatibility remain unverified.
+- **Assistant and governance.** The built-in assistant simulates proposals offline. The optional local MCP listener uses session permissions. Local grants do not establish centrally enforced provider and tool policies.
+- **DAX debugging.** Offline traces support expression review. Data-dependent values require a live engine. Shared feature names do not imply identical APIs, supported expressions or script compatibility.
 
 ## Six guided Model analysis workflows
 
