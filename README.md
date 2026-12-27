@@ -1,16 +1,24 @@
 # Death 2 Tabular 3
 
-**Version 3.0.1 · Windows x64 · Desktop editor and command-line tools**
+**Version 3.0.3 · Windows x64 · Desktop editor and command-line tools**
 
 Edit Power BI and Analysis Services tabular models, write and debug DAX, and review changes before you save. New installations include a 60-day trial. A perpetual license activates offline under **Help → License**.
 
-**[Download Setup.exe](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.1/Setup.exe)** · [Release notes and checksums](https://github.com/gdeckler/Death2Tabular3/releases/tag/v3.0.1) · [Get a license](https://death2software.com) · [Send feedback](https://github.com/gdeckler/Death2Tabular3/issues)
+**[Download Setup.exe](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.3/Setup.exe)** · [Release notes and checksums](https://github.com/gdeckler/Death2Tabular3/releases/tag/v3.0.3) · [Get a license](https://death2software.com) · [Send feedback](https://github.com/gdeckler/Death2Tabular3/issues)
 
 ### Start here
 
-1. Close the editor before running setup. If you are upgrading from 3.0.0, use **Help → Check for updates** or download the installer and keep your existing installation scope. Your activation and trial dates carry over. The Windows publisher is self-signed. Compare the SHA-256 digest with the release notes before running setup.
+1. Close the editor before running setup. If you are upgrading from an earlier 3.x version, use **Help → Check for updates** or download the installer and keep your existing installation scope. Your activation and trial dates carry over. The Windows publisher is self-signed. Compare the SHA-256 digest with the release notes before running setup.
 2. [Download Guided Learning for 3.0.1](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.1/GuidedLearning_3.0.1.zip), extract the entire ZIP and open **START-HERE.txt**. The kit includes 33 exercises, an interactive 19-check walkthrough, a DAX quickstart, the user manual and practice files.
 3. Open a copy of `Models/01-Sales.bim` with **Ctrl+O**. Select **Sales → Amount Band** and choose **Model → Trace selected measure offline**. Press **F11** to follow the formula. Choose **Guide Me** in a tool for step-by-step help.
+
+### What changed in 3.0.3
+
+- **Power BI and Fabric setup.** Setup downloads and verifies the Microsoft Analysis Services clients and installs the x64 Visual C++ runtime if needed. Allow Internet access during setup. Windows may ask for administrator approval.
+- **Workspace sign-in.** Choose **Model → Deploy to Power BI** and sign in with a work or school account in your browser. Use **Switch account** if Microsoft selects the wrong organization. Workspace discovery may require IT approval. You can also enter a workspace XMLA endpoint directly.
+- **Connection diagnostics.** Open **Help → System Diagnostics** to check the components, repair a missing download or test Microsoft sign-in. See [connection setup](#prepare-power-bi-and-fabric-connections) and [offline packages](#offline-client-packages).
+
+Version 3.0.2 also fixed menus in smaller windows and added alphabetical sorting within each level of TOM Explorer.
 
 ### Learn the new workflows
 
@@ -70,14 +78,14 @@ Edit Power BI and Analysis Services tabular models, write and debug DAX, and rev
 - [Additional model tools](#additional-model-tools)
 
 ## Getting started
-Death 2 Tabular 3 user manual | Windows desktop and CLI | 3.0.1
+Death 2 Tabular 3 user manual | Windows desktop and CLI | 3.0.3
 ### Using the editor
 Select a server and catalog in Live DAX and choose Open model snapshot to load TOM Explorer and Properties. Merely selecting a query catalog does not load the editable model. Choose an object in the tree to edit its expression and attributes. Use + DAX query for a query document. The query target can differ from the open model. Verify both names before running a query. Use Focus query to hide the side panes, or View > Restore layout to reset splitters and return to the model without closing drafts.
-### Find your way around 3.0.1
-Start Death 2 Tabular 3 from the Windows Start menu. The left rail has three sections. Use Workspace to open a model or query, Model to edit objects, and Validate to check your work. Small windows keep the same commands in the menu and toolbar. Choose Editor tools in a compact formula pane to open the editing commands. Drag pane dividers to give an editor more space.
+### Find your way around 3.0.3
+Start Death 2 Tabular 3 from the Windows Start menu. The left rail has three sections. Use Workspace to open a model or query, Model to edit objects, and Validate to check your work. Small windows keep the same commands in the menu and toolbar. When a menu is taller than the window, scroll over it with the mouse wheel or drag its scrollbar to reach the remaining commands. Choose Editor tools in a compact formula pane to open the editing commands. Drag pane dividers to give an editor more space.
 
 ### Practice with Guided Learning
-Download GuidedLearning_3.0.1.zip from the 3.0.1 release and extract the entire folder. Open START-HERE.txt for the exercise map. Try Acceptance.html for the 19 guided checks. For a first measure trace, open a copy of Models/01-Sales.bim and select Sales > Amount Band in TOM Explorer. Choose Model > Trace selected measure offline. Press F11 to follow an expression and Stop and return when finished. Use the separate debugger guide for worked examples of live values and evaluation context.
+Download [GuidedLearning_3.0.1.zip](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.1/GuidedLearning_3.0.1.zip) from the 3.0.1 release and extract the entire folder. Open START-HERE.txt for the exercise map. Try Acceptance.html for the 19 guided checks. For a first measure trace, open a copy of Models/01-Sales.bim and select Sales > Amount Band in TOM Explorer. Choose Model > Trace selected measure offline. Press F11 to follow an expression and Stop and return when finished. Use the separate debugger guide for worked examples of live values and evaluation context.
 
 ### Move and recover tool windows
 Open Model analysis, Direct Lake, Preferences or another tool. Drag the Windows title bar to a second monitor and resize the window using its edges. You can keep several tools open while you use the editor. Select Keep on top to leave one above other apps, then clear it when you finish. The editor remembers each tool's normal size and position for this session.
@@ -251,7 +259,7 @@ Download Setup.exe from https://github.com/gdeckler/Death2Tabular3/releases/late
 
 The Windows publisher certificate is self-signed. Windows may report an unknown publisher. Verify the source and compare the installer SHA-256 with the release digest before running setup. Do not disable Windows security or import a new trust root. The updater verifies its own signed manifest separately.
 
-To upgrade from 3.0.0, choose Help > Check for updates or run Setup.exe from the 3.0.1 release. Close the editor and keep the same installation scope. The installer preserves the existing license and original trial dates. Version 2.0.347 checks specifically for 3.0.0. If you use that route, check again from 3.0.0 to get the latest 3.x release. Earlier development builds require manual installation. Death 2 Tabular 2 is a separate application.
+To upgrade from an earlier 3.x version, choose Help > Check for updates or run [Setup.exe from the 3.0.3 release](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.3/Setup.exe). Close the editor and keep the same installation scope. The installer preserves the existing license and original trial dates. Version 2.0.347 checks specifically for 3.0.0. If you use that route, check again from 3.0.0 to get the latest 3.x release. Earlier development builds require manual installation. Death 2 Tabular 2 is a separate application.
 
 ### Find the right workflow
 Use the model tree to change definitions. Use Live DAX to query a running model. Use Tools > Model analysis to check report impact, merge revisions, test measures, compare performance, trace a column or review findings. Search this guide for the tab name to find a worked example.
@@ -355,31 +363,24 @@ Use Model > Deploy. Verify the destination server and database. Review options f
 Review deployment messages, dependencies and unprocessed objects. A successful metadata deployment can still require a refresh. Power BI features and DAX functions may be unavailable on a different Analysis Services engine.
 
 ## Deploy to Power BI
-### Set up workspace discovery
-Workspace discovery is optional. The installer does not install PowerShell or the Power BI module. For the tested configuration, install 64-bit PowerShell 7 from Microsoft Store or the standard Microsoft installer. Open PowerShell 7 as your regular Windows user. Install Microsoft's signed MicrosoftPowerBIMgmt.Profile module from PowerShell Gallery. Version 1.3.84 or later is required. The full Power BI module suite is optional.
+### Sign in and choose a workspace
+Use a Microsoft work or school account. The editor includes Microsoft sign-in for the public Power BI service. You do not need to install PowerShell 7, a Power BI module, Power BI Desktop or a separate .NET desktop runtime to connect to the service.
 
-    Install-Module -Name MicrosoftPowerBIMgmt.Profile -MinimumVersion 1.3.84 -Scope CurrentUser -Repository PSGallery
+1. Open a model and choose Model > Deploy to Power BI. Complete Microsoft sign-in in your default browser. If the browser is behind the editor, use Alt+Tab. Return to the editor after Microsoft confirms sign-in.
+2. The first time, your organization may ask you to approve read access to your workspace list (Workspace.Read.All). If approval is restricted, ask your administrator or use Enter XMLA endpoint. The app does not grant itself permission to change a model.
+3. Check the account displayed in the wizard. Microsoft may reuse your browser sign-in. Choose Switch account to see the Microsoft account chooser. Select the workspace and choose Next. If a second Microsoft prompt opens for the XMLA connection, choose the same account. The editor checks the account, capacity and model compatibility before you can continue.
+4. Refresh workspaces to sign in again if access changes or the 15-minute workspace list expires.
 
-Check what is available to this account.
-
-    $PSVersionTable.PSVersion
-    Get-Module -ListAvailable MicrosoftPowerBIMgmt.Profile | Select-Object Name, Version, Path
-
-If you have an older version, update it and sign in again.
-
-    Update-Module -Name MicrosoftPowerBIMgmt.Profile -Scope CurrentUser
-
-An all-accounts editor installation does not share a per-user PowerShell module. Repeat setup for each user or ask your administrator to provision the signed module. A restricted machine may require your organization's approved installation process.
 ### Choose the destination
-Open a model, then choose Model > Deploy to Power BI. Complete Microsoft sign-in with your work or school account. Keep the editor active while the Microsoft account window opens. If the editor stays in front for five seconds while waiting, it minimizes once and restores when discovery finishes. You can also minimize it yourself or switch to Microsoft sign-in with Alt+Tab. If you minimize it manually, restore it from the taskbar. The wizard lists workspaces this account can access. The wizard uses this same sign-in to check XMLA access and preview changes. If your session expires, refresh the workspace list and sign in again. The wizard limits reuse to 15 minutes. Check the displayed account before continuing.
 Search by workspace name or ID. Choose a row and click Next, double-click a row, or use the arrow keys and Enter. Refresh workspaces to repeat discovery after access or capacity changes.
 Shared-capacity and read-only workspaces are hidden by default. Select Show unavailable to see the reasons. Capacity available means the workspace passed the directory checks. Needs XMLA check means the directory did not supply complete eligibility details. Next verifies XMLA connectivity, account and model compatibility without writing a model. An empty list of semantic models can still be a valid destination.
 ### Review and deploy
 Enter a new semantic model name or select an existing one. Choose Next, review the options and select Generate preview. Confirm the correct workspace and model before choosing Deploy new database or Replace database. For a replacement, choose a backup folder and type the exact target name. Discovery and preview do not prove write access. The service must allow XMLA read/write and your account must have permission to deploy.
 Deployment publishes model metadata. PBIX report pages stay in the report. Check credentials and refresh the deployed model. For an incremental refresh policy, load historical partitions before relying on the incremental window.
 ### Troubleshooting
-Check your version under Help > About. If sign-in fails, check for a Microsoft prompt and verify PowerShell and the module version under the same Windows account. If module signature or execution policy checks fail, ask your administrator for a trusted installation. Do not disable security policies. The setup uses the standard public Power BI service.
-To connect without workspace discovery, choose Enter XMLA endpoint or Model > Deploy. Paste the workspace connection URL from Power BI and choose Microsoft Entra MFA. Use this path for a guest tenant or a workspace the picker cannot resolve. The PowerShell module is not required for manual XMLA, offline model editing or CLI deployment.
+Open Help > System Diagnostics. Check again verifies this Windows profile without contacting Power BI. Choose Repair connections for a missing component. Test sign-in opens the browser and reports the number of accessible workspaces. A successful sign-in still requires a separate XMLA check for the selected workspace.
+If you see AADSTS650052, choose Switch account and select an account in the organization that provides your Power BI workspace. If that fails, ask the administrator to check the Power BI service for that organization.
+If the browser cannot return to the app, check your default browser and allow the local sign-in callback to http://localhost. If Microsoft requires approval, use your organization's consent process. For a guest tenant or a missing workspace, choose Enter XMLA endpoint or Model > Deploy, paste the workspace connection URL from Power BI and select Microsoft Entra MFA. Check that your organization enables XMLA and grants you access to the semantic model.
 
 ## Translations and perspectives
 ### Translations
@@ -407,6 +408,7 @@ Read any fix script before applying it. Test on a copy, inspect the resulting mo
 - Alt+Left / Alt+Right   Previous or next object
 - F1   User manual
 ### Tree shortcuts
+TOM Explorer keeps the main model folders in their usual order. Within each folder or table, objects and subfolders are sorted together by their displayed names, ignoring case. Use View > Sort alphabetically or Ctrl+F2 to toggle this display order. Sorting leaves the model and its hierarchy level definitions unchanged.
 - F2   Rename the selected object
 - Ctrl+Shift+F   Pause or restore the active filter
 - Ctrl+1 / Ctrl+2 / Ctrl+3   Measures, columns, hierarchies
@@ -469,11 +471,15 @@ Use the separate CLI executable in PowerShell. Replace the path below with the f
     & $cli --help
 
 ### Check the runtime and license
-Run these commands under the Windows account that will use the application. The first reports the entitlement. The second prepares the analysis libraries. The third displays third-party notices.
+Run these commands under the Windows account that will use the application.
 
     & $cli --license-status
-    & $cli --prepare-runtime
+    & $cli --diagnose-connections
+    & $cli --prepare-connections
+    & $cli --test-power-bi
     & $cli --notices
+
+Use --diagnose-connections for local checks without downloads or sign-in. Use --prepare-connections to obtain or repair the verified clients and install the x64 runtime if needed. The older --prepare-runtime command only prepares the Analysis Services packages. Use --test-power-bi for an interactive browser sign-in. It reports the workspace count without printing account details, tokens or workspace names. The connection checks return 0 when all checks pass and 3 when a component needs attention. An unattended install can return 4 when the application installed successfully but connection setup needs repair.
 
 Open Help > License, paste one D2T3-K1- code or choose Load key file for a single .d2t3 or .txt file, then select Activate. After trial expiry the same controls appear at startup. The CLI accepts one code on standard input with --activate. Both verify offline and show only the last eight serial characters. Windows protects the saved code for your profile. Keep the original for another profile or computer. K1 is perpetual and covers unlimited computers and future versions. Keep the key out of command arguments and logs. The normal CLI does not accept internal test keys.
 ### Versioned JSON commands
@@ -524,8 +530,23 @@ Use local-models to discover endpoints. Replace the example port and database na
 ## Installation and recovery
 ### Power BI ribbon
 Choose All accounts during setup and enable the Power BI Desktop External Tools option. Close and restart Power BI Desktop after installation. With Just me, shared registration is unavailable. Use Tools > Check Power BI Desktop registration to inspect the current registration. Tools also provides commands to register, remove the registration or export a Power BI external tool manifest. Check the executable path and product version if more than one edition is installed.
+### Prepare Power BI and Fabric connections
+Setup includes the application runtime and Microsoft sign-in. It automatically checks the Microsoft Analysis Services clients and the x64 Visual C++ runtime. A new installation needs Internet access to api.nuget.org for the two Microsoft client packages. If the runtime is missing, setup downloads the approved installer from download.visualstudio.microsoft.com. Windows may ask for administrator approval. Allow setup to finish. Restart Windows only if requested.
+
+Verified client files are cached for each Windows account. On an All accounts installation, the first model operation under a different account can download the clients for that account. A working cache can be reused without a download. A live Power BI or Fabric connection still requires Internet access, a supported workspace and the appropriate permissions.
+
+If setup reports that preparation is incomplete, the application remains installed. Open Help > System Diagnostics and choose Repair connections when the package source is available. Check again verifies local components. Test sign-in checks the Power BI workspace list separately. If repair is blocked, ask your administrator about network or application controls.
+
 ### Offline client packages
-The first model operation needs Microsoft.AnalysisServices and Microsoft.AnalysisServices.AdomdClient, version 19.120.4. For an offline PC, provide both original NuGet packages in a folder and set D2T_PACKAGE_SOURCE to that folder. Run the CLI with --prepare-runtime under each account that will use the editor.
+For restricted PCs, an administrator can set D2T_PACKAGE_SOURCE to the absolute path of a folder containing the original, unchanged Microsoft files. Keep these filenames.
+
+- microsoft.analysisservices.19.120.4.nupkg
+- microsoft.analysisservices.adomdclient.19.120.4.nupkg
+- VC_redist.x64.exe (only if the x64 runtime is missing)
+
+The 3.0.3 build accepts the Microsoft x64 redistributable 14.52.37025.0 with SHA-256 7ACA0477C32519E54D888102ECF02495C8C05F83D61858A73BF75958DDC29835. A different revision with the same filename will fail verification. A compatible runtime already installed by IT can also satisfy the check.
+
+Set the folder before launching setup or the application. The default cache is %LOCALAPPDATA%\Death2Tabular\Clients. D2T_PACKAGE_CACHE can select a different absolute, private, writable parent folder. When DisablePackageDownload is in force, supply the approved offline folder or provision the client cache for each account. Never disable your organization's security controls.
 ### Software updates
 Choose Help > Check for updates to see availability. The normal Windows build checks github.com/gdeckler/Death2Tabular3 at startup. Verified newer 3.x installers download automatically. When closing the editor, choose Install on exit to start setup, Exit without installing to defer, or Keep working to return to the editor. Recheck before exiting if a download was interrupted. Offline checks do not block editing. Update checks never extend the trial. Use a verified installer from your normal distribution channel for manual upgrades.
 ### Repair or uninstall
