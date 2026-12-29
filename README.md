@@ -1,22 +1,24 @@
 # Death 2 Tabular 3
 
-**Version 3.0.3 · Windows x64 · Desktop editor and command-line tools**
+**Version 3.0.4 · Windows x64 · Desktop editor and command-line tools**
 
 Edit Power BI and Analysis Services tabular models, write and debug DAX, and review changes before you save. New installations include a 60-day trial. A perpetual license activates offline under **Help → License**.
 
-**[Download Setup.exe](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.3/Setup.exe)** · [Release notes and checksums](https://github.com/gdeckler/Death2Tabular3/releases/tag/v3.0.3) · [Get a license](https://death2software.com) · [Send feedback](https://github.com/gdeckler/Death2Tabular3/issues)
+**[Download Setup.exe](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.4/Setup.exe)** · [Release notes and checksums](https://github.com/gdeckler/Death2Tabular3/releases/tag/v3.0.4) · [Get a license](https://death2software.com) · [Send feedback](https://github.com/gdeckler/Death2Tabular3/issues)
 
 ### Start here
 
-1. Close the editor before running setup. If you are upgrading from an earlier 3.x version, use **Help → Check for updates** or download the installer and keep your existing installation scope. Your activation and trial dates carry over. The Windows publisher is self-signed. Compare the SHA-256 digest with the release notes before running setup.
+1. For a new installation, download **Setup.exe**. To upgrade from 3.x, choose **Help → Check for updates** or use the installer. Close the editor before setup and keep the same installation scope to carry over your activation and trial dates. Death 2 Software signs the installer with a self-signed certificate. Check its SHA-256 digest against the release notes before running it.
 2. [Download Guided Learning for 3.0.1](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.1/GuidedLearning_3.0.1.zip), extract the entire ZIP and open **START-HERE.txt**. The kit includes 33 exercises, an interactive 19-check walkthrough, a DAX quickstart, the user manual and practice files.
 3. Open a copy of `Models/01-Sales.bim` with **Ctrl+O**. Select **Sales → Amount Band** and choose **Model → Trace selected measure offline**. Press **F11** to follow the formula. Choose **Guide Me** in a tool for step-by-step help.
 
-### What changed in 3.0.3
+### What changed in 3.0.4
 
-- **Power BI and Fabric setup.** Setup downloads and verifies the Microsoft Analysis Services clients and installs the x64 Visual C++ runtime if needed. Allow Internet access during setup. Windows may ask for administrator approval.
-- **Workspace sign-in.** Choose **Model → Deploy to Power BI** and sign in with a work or school account in your browser. Use **Switch account** if Microsoft selects the wrong organization. Workspace discovery may require IT approval. You can also enter a workspace XMLA endpoint directly.
-- **Connection diagnostics.** Open **Help → System Diagnostics** to check the components, repair a missing download or test Microsoft sign-in. See [connection setup](#prepare-power-bi-and-fabric-connections) and [offline packages](#offline-client-packages).
+- **Open a Power BI or Fabric model by name.** Choose **File → Open from Power BI / Fabric** or **Browse workspaces** on the welcome screen. Choose **Sign in**, select a workspace, choose **Show models**, then select a model and choose **Open semantic model**. You can inspect the snapshot in TOM Explorer without typing an XMLA endpoint.
+- **Sign in through Windows.** Select a Microsoft work or school account in the Windows account picker. If the model connection asks again, choose the same account. Your organization may require approval for workspace discovery. You can still enter a known XMLA endpoint in Live DAX.
+- **Run a query in Live DAX.** Choose a model, write DAX, then press **F5** to see results below the editor. Use **Query options** for row limits and IntelliSense, **Editor tools** for editing commands and **Result details** to check which model answered the query.
+
+Setup prepares the Microsoft clients and installs the Visual C++ x64 runtime when needed. Use Internet access or an [offline package source](#offline-client-packages) for first setup. **Help → System Diagnostics** checks the components and tests sign-in. See [Power BI and Fabric connection setup](#prepare-power-bi-and-fabric-connections).
 
 Version 3.0.2 also fixed menus in smaller windows and added alphabetical sorting within each level of TOM Explorer.
 
@@ -24,6 +26,7 @@ Version 3.0.2 also fixed menus in smaller windows and added alphabetical sorting
 
 | I want to… | Start here |
 | --- | --- |
+| Open a Power BI or Fabric semantic model | [Browse workspaces](#open-from-power-bi--fabric) or [connect directly in Live DAX](#live-dax-and-connections) |
 | Find the equivalent of a familiar command | [Coming from Tabular Editor 3](#coming-from-tabular-editor-3) · 57 task mappings |
 | Inspect an existing measure | [DAX debugger](#dax-debugger) or [download the worked guide](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.1/Debug-an-existing-measure.md) |
 | Try the changes in 3.0.1 | [Download the interactive 19-check checklist](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.1/Acceptance-3.0.1.html) and open it locally. The sample files are in Guided Learning. |
@@ -78,10 +81,10 @@ Version 3.0.2 also fixed menus in smaller windows and added alphabetical sorting
 - [Additional model tools](#additional-model-tools)
 
 ## Getting started
-Death 2 Tabular 3 user manual | Windows desktop and CLI | 3.0.3
+Death 2 Tabular 3 user manual | Windows desktop and CLI | 3.0.4
 ### Using the editor
-Select a server and catalog in Live DAX and choose Open model snapshot to load TOM Explorer and Properties. Merely selecting a query catalog does not load the editable model. Choose an object in the tree to edit its expression and attributes. Use + DAX query for a query document. The query target can differ from the open model. Verify both names before running a query. Use Focus query to hide the side panes, or View > Restore layout to reset splitters and return to the model without closing drafts.
-### Find your way around 3.0.3
+Use File > Open from Power BI / Fabric to pick a workspace and semantic model. For a direct server connection in Live DAX, choose Open model snapshot to load TOM Explorer and Properties. Merely selecting a query catalog does not load the editable model. Choose an object in the tree to edit its expression and attributes. Use + DAX query for a query document. The query target can differ from the open model. Verify both names before running a query. Use Focus query to hide the side panes, or View > Restore layout to reset splitters and return to the model without closing drafts.
+### Find your way around 3.0.4
 Start Death 2 Tabular 3 from the Windows Start menu. The left rail has three sections. Use Workspace to open a model or query, Model to edit objects, and Validate to check your work. Small windows keep the same commands in the menu and toolbar. When a menu is taller than the window, scroll over it with the mouse wheel or drag its scrollbar to reach the remaining commands. Choose Editor tools in a compact formula pane to open the editing commands. Drag pane dividers to give an editor more space.
 
 ### Practice with Guided Learning
@@ -113,7 +116,7 @@ In the app, open Help > Coming from Tabular Editor 3 and type a task, command or
 | Open a BIM file | Use Ctrl+O and choose the model file. | Use File > Open file (Ctrl+O). Use File > Open BIM as if you need to specify Analysis Services or Power BI / Fabric. |
 | Open or save TMDL | Open the model folder or save the project as a folder. | Use File > Open folder. To write a copy use File > Save TMDL folder. Check File > TMDL file layout before reorganizing a project. |
 | Connect to SSAS | Press Ctrl+Shift+O, choose the server and open the database. | Use File > Open from server (Ctrl+Shift+O). In Live DAX, specify the instance and catalog, then Open model snapshot to edit metadata. |
-| Connect to Fabric or Power BI | Open a model using the workspace XMLA endpoint and Microsoft sign-in. | Choose Live DAX, enter the workspace endpoint and select Microsoft Entra MFA. List catalogs, choose the semantic model and open the snapshot. |
+| Connect to Fabric or Power BI | Open a model using the workspace XMLA endpoint and Microsoft sign-in. | Choose File > Open from Power BI / Fabric. Sign in, select a workspace, choose Show models, then select a model and choose Open semantic model. |
 | Find the tree, formula and properties | Show TOM Explorer, Expression Editor and the Properties pane. | Choose View > Restore layout, then select a measure in TOM Explorer. The expression is above Properties. Use All properties for the complete inspector. |
 | Recover a tool window | Choose Window > Default layout to restore the standard arrangement of tool panes. | Choose View > Tool windows to focus an open window. Choose Bring all tools to this display after disconnecting a monitor. Drag the title bar to move a tool. Use View > Restore layout for editor panes. |
 | Keep a working database in sync | Bind a workspace database to the project and synchronize changes. | Open Model > Workspace recovery on a local project. Enter an existing disposable development catalog and use Link and compare. For later changes use Connect and compare. Review drift and confirm publication separately from Save. |
@@ -146,8 +149,8 @@ In the app, open Help > Coming from Tabular Editor 3 and type a task, command or
 | Task | Tabular Editor 3 | Death 2 Tabular 3 |
 | --- | --- | --- |
 | Start a query | Open a new DAX query document and connect it to a model. | Choose + DAX query or File > New > DAX query. Select the server and catalog for this tab. The query can target a different model from the editor. |
-| Get IntelliSense | In a DAX editor press Ctrl+Space. | Click inside the code field and press Ctrl+Space. In Live DAX use Load IntelliSense for the current catalog. Confirm View > Automatic IntelliSense for suggestions while typing. |
-| Test a role or identity | Choose an impersonation option for a connection where permissions allow it. | In Live DAX open Query identity. Set Roles, Effective user or CustomData as appropriate. Rerun the query and verify the actual returned data. Changing the requested identity clears old results. |
+| Get IntelliSense | In a DAX editor press Ctrl+Space. | Click inside the code field and press Ctrl+Space. In Live DAX choose Query options > Load IntelliSense for the current catalog. Confirm View > Automatic IntelliSense for suggestions while typing. |
+| Test a role or identity | Choose an impersonation option for a connection where permissions allow it. | In Live DAX choose Show connection settings > Query identity and roles. Set Roles, Effective user or CustomData as appropriate. Rerun the query and verify the actual returned data. Changing the requested identity clears old results. |
 | Create a DAX function | Create a model function or try DEFINE FUNCTION in a query on a supported engine. | Use Model > Create new > User-defined function on a compatible model at level 1702 or higher. A DEFINE FUNCTION in Live DAX lasts only for that query. Engine support varies. |
 | Compare result sets | Run multiple EVALUATE statements and select each result grid. | In one Live DAX tab, run the complete document. Choose Result 1 or Result 2 and expand Sort and filter. Clear filters before comparing row counts. |
 | Export query results | Export the selected grid to a CSV or Excel file. | Choose the result grid and open Export rows. Set the displayed range and choose Export TSV. Import the file as tab-separated text. Filters and sort order affect the export. |
@@ -222,7 +225,7 @@ Installed lists packages for this model. Find an update fills in the search term
 Use Local catalog to open an existing trusted catalog file when offline or when public downloads are disabled. Select the available packages and choose Preview changes. If a required dependency is missing, get a complete catalog before trying again. The contents of the model stay unchanged until you approve a batch.
 
 ## Direct Lake tables and mappings
-1. In Live DAX, enter the workspace XMLA endpoint, choose Microsoft Entra MFA, list catalogs and select your semantic model. Choose Open model snapshot. Open an editable model at compatibility level 1604 or higher with a named M source expression. A connected query tab by itself is insufficient.
+1. Choose File > Open from Power BI / Fabric, sign in, select the workspace, then choose Show models and open the semantic model. Open an editable model at compatibility level 1604 or higher with a named M source expression. A connected query tab by itself is insufficient.
 2. Choose Direct Lake on the rail or Model > Direct Lake tables and mappings. Use Add table to create a semantic table over an existing entity. Select the appropriate shared expression. For a first binding, verify its definition and confirm by typing the exact expression name. Enter a unique model table name, schema if applicable, physical entity and one or more model column, physical column and data type combinations. Get exact identifiers and types from your source.
 3. For an existing single-entity table, choose Edit binding to change the entity, change eligible physical mappings or add columns. Existing model column names, types and key mappings are protected. To exchange two physical mappings, use Swap columns and select two non-key columns of the same type.
 4. Choose Review bindings, read each change and go back to correct any issues. Stage new table or Stage binding changes modifies the local snapshot. For a swap, review the source pairs and choose Stage column swap. Inspect the result in TOM Explorer. Undo and Redo are available before saving.
@@ -259,7 +262,7 @@ Download Setup.exe from https://github.com/gdeckler/Death2Tabular3/releases/late
 
 The Windows publisher certificate is self-signed. Windows may report an unknown publisher. Verify the source and compare the installer SHA-256 with the release digest before running setup. Do not disable Windows security or import a new trust root. The updater verifies its own signed manifest separately.
 
-To upgrade from an earlier 3.x version, choose Help > Check for updates or run [Setup.exe from the 3.0.3 release](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.3/Setup.exe). Close the editor and keep the same installation scope. The installer preserves the existing license and original trial dates. Version 2.0.347 checks specifically for 3.0.0. If you use that route, check again from 3.0.0 to get the latest 3.x release. Earlier development builds require manual installation. Death 2 Tabular 2 is a separate application.
+To upgrade from an earlier 3.x version, choose Help > Check for updates or run [Setup.exe from the 3.0.4 release](https://github.com/gdeckler/Death2Tabular3/releases/download/v3.0.4/Setup.exe). Close the editor and keep the same installation scope. The installer preserves the existing license and original trial dates. Version 2.0.347 checks specifically for 3.0.0. If you use that route, check again from 3.0.0 to get the latest 3.x release. Earlier development builds require manual installation. Death 2 Tabular 2 is a separate application.
 
 ### Find the right workflow
 Use the model tree to change definitions. Use Live DAX to query a running model. Use Tools > Model analysis to check report impact, merge revisions, test measures, compare performance, trace a column or review findings. Search this guide for the tab name to find a worked example.
@@ -340,11 +343,24 @@ In an expression such as [Amount] * 2, click between two letters of Amount. The 
 Open View > Relationship diagrams to examine table connections. Check endpoint columns and filter direction in the model properties before changing a relationship. For references from report visuals, use Report impact in Tools > Model analysis.
 
 ## Live DAX and connections
+### Open from Power BI / Fabric
+1. Choose File > Open from Power BI / Fabric or Browse workspaces on the welcome screen. You can start with an empty editor.
+2. Select Sign in. Choose a Microsoft work or school account in the Windows dialog. The app reads the workspace list for the selected organization. Use Switch account if a workspace is missing.
+3. Search for a workspace by name or ID. Select it and choose Show models. If the XMLA client asks you to sign in, choose the same account. If you don’t see the Microsoft window, check Alt+Tab. Cancel stops the pending read and leaves the open model and query unchanged. No address is required.
+4. Find a semantic model, select it and choose Open semantic model. You can also double-click an entry or use the arrow keys and Enter. Back returns to the workspace list. Refresh models reloads the selected workspace.
+5. Inspect the tables, measures and properties in TOM Explorer. Opening reads a snapshot. Choose Save As for a local copy. Saving changes back to the workspace requires write permission.
+
+A workspace can be listed even when its models are unavailable. Check the account, Build permission, capacity, XMLA settings and any PPU requirements. Read-only workspaces can be opened when the service allows access. Deployment has separate write checks. Refresh workspaces if the list expires after 15 minutes. For a guest organization or a known connection URL, choose Enter XMLA endpoint to use the manual settings in Live DAX.
+
 ### Select the target
 Use File > Open from server or Tools > Local connections. For Power BI Desktop, match the report name and current port. For Analysis Services, choose the default or named instance. Select the database explicitly.
 ### Create a query and load IntelliSense
-Choose File > New > DAX query. Enter the server first, then the authentication method, then the catalog. Changing the server or identity can clear a previous choice. Use List catalogs or enter the catalog explicitly. For Fabric, paste the workspace XMLA endpoint, choose Microsoft Entra MFA and enter the semantic model name. Complete any Microsoft sign-in prompt yourself.
-Click Load IntelliSense for that query tab. Click inside the query and press Ctrl+Space. If model names are missing, check the active tab, server, catalog, permissions and identity. A matching open model may supply local names. Loading suggestions from the selected catalog checks them against the active identity. Check View > Automatic IntelliSense for suggestions as you type.
+Choose File > New > DAX query or + DAX query. Live DAX keeps a connection for each query tab.
+1. Choose a model. Browse workspaces opens the Power BI and Fabric picker and keeps your query text. Find local models searches for local instances. For a known address, choose Show connection settings, enter the server, check Authentication and use List catalogs. Select a catalog or enter its name. Power BI and Azure Analysis Services addresses select Microsoft Entra MFA by default. Changing the server or identity clears stale results.
+2. Write DAX and choose Run query. F5 runs the selection or document. Shift+F5 runs the current block. Check the displayed target before running. Open model snapshot is optional for direct queries.
+3. Review results below the editor. Expand Result details below the grid to check the query target, identity and revision at run time or copy the selected cell as JSON. Query options contains Row limit, Load IntelliSense and Check functions. Zero keeps all rows. Editor tools groups Find / Replace, Comment, Uncomment, Go to definition, Format locally, Fold call, Snippets, Go to line and Check delimiters. Use More actions to duplicate a query, save as another file, save all, pin, move or split documents, or reset groups. A matching connected model also lets you schedule one run after the next live save from this menu. To test a role, expand Show connection settings > Query identity and roles. Return to Original before opening an editable snapshot.
+
+Choose Query options > Load IntelliSense for that query tab. Click inside the query and press Ctrl+Space. If model names are missing, check the active tab, server, catalog, permissions and identity. A matching open model may supply local names. Loading suggestions from the selected catalog checks them against the active identity. Check View > Automatic IntelliSense for suggestions as you type.
 ### Test a query
 Choose View > Live DAX and check the server and catalog. Run this one-row query to check connectivity without using your tables.
 
@@ -366,9 +382,9 @@ Review deployment messages, dependencies and unprocessed objects. A successful m
 ### Sign in and choose a workspace
 Use a Microsoft work or school account. The editor includes Microsoft sign-in for the public Power BI service. You do not need to install PowerShell 7, a Power BI module, Power BI Desktop or a separate .NET desktop runtime to connect to the service.
 
-1. Open a model and choose Model > Deploy to Power BI. Complete Microsoft sign-in in your default browser. If the browser is behind the editor, use Alt+Tab. Return to the editor after Microsoft confirms sign-in.
+1. Open a model and choose Model > Deploy to Power BI. Choose your work or school account in the Windows sign-in dialog.
 2. The first time, your organization may ask you to approve read access to your workspace list (Workspace.Read.All). If approval is restricted, ask your administrator or use Enter XMLA endpoint. The app does not grant itself permission to change a model.
-3. Check the account displayed in the wizard. Microsoft may reuse your browser sign-in. Choose Switch account to see the Microsoft account chooser. Select the workspace and choose Next. If a second Microsoft prompt opens for the XMLA connection, choose the same account. The editor checks the account, capacity and model compatibility before you can continue.
+3. Check the account displayed in the wizard. Windows may remember a previous sign-in. Choose Switch account to see the Microsoft account chooser. Select the workspace and choose Next. If a second Microsoft prompt opens for the XMLA connection, choose the same account. The editor checks the account, capacity and model compatibility before you can continue.
 4. Refresh workspaces to sign in again if access changes or the 15-minute workspace list expires.
 
 ### Choose the destination
@@ -378,9 +394,9 @@ Shared-capacity and read-only workspaces are hidden by default. Select Show unav
 Enter a new semantic model name or select an existing one. Choose Next, review the options and select Generate preview. Confirm the correct workspace and model before choosing Deploy new database or Replace database. For a replacement, choose a backup folder and type the exact target name. Discovery and preview do not prove write access. The service must allow XMLA read/write and your account must have permission to deploy.
 Deployment publishes model metadata. PBIX report pages stay in the report. Check credentials and refresh the deployed model. For an incremental refresh policy, load historical partitions before relying on the incremental window.
 ### Troubleshooting
-Open Help > System Diagnostics. Check again verifies this Windows profile without contacting Power BI. Choose Repair connections for a missing component. Test sign-in opens the browser and reports the number of accessible workspaces. A successful sign-in still requires a separate XMLA check for the selected workspace.
+Open Help > System Diagnostics. Check again verifies this Windows profile without contacting Power BI. Choose Repair connections for a missing component. Test sign-in uses Windows Web Account Manager and reports the number of accessible workspaces. A successful sign-in still requires a separate XMLA check for the selected workspace.
 If you see AADSTS650052, choose Switch account and select an account in the organization that provides your Power BI workspace. If that fails, ask the administrator to check the Power BI service for that organization.
-If the browser cannot return to the app, check your default browser and allow the local sign-in callback to http://localhost. If Microsoft requires approval, use your organization's consent process. For a guest tenant or a missing workspace, choose Enter XMLA endpoint or Model > Deploy, paste the workspace connection URL from Power BI and select Microsoft Entra MFA. Check that your organization enables XMLA and grants you access to the semantic model.
+If the account chooser is unavailable, use an interactive Windows session and check with IT that Windows Web Account Manager is available. The editor blocks fallback to the default browser for workspace discovery. If Microsoft requires approval, use your organization's consent process. For a guest tenant or a missing workspace, choose Enter XMLA endpoint or Model > Deploy, paste the workspace connection URL from Power BI and select Microsoft Entra MFA. Check that your organization enables XMLA and grants you access to the semantic model.
 
 ## Translations and perspectives
 ### Translations
@@ -479,7 +495,7 @@ Run these commands under the Windows account that will use the application.
     & $cli --test-power-bi
     & $cli --notices
 
-Use --diagnose-connections for local checks without downloads or sign-in. Use --prepare-connections to obtain or repair the verified clients and install the x64 runtime if needed. The older --prepare-runtime command only prepares the Analysis Services packages. Use --test-power-bi for an interactive browser sign-in. It reports the workspace count without printing account details, tokens or workspace names. The connection checks return 0 when all checks pass and 3 when a component needs attention. An unattended install can return 4 when the application installed successfully but connection setup needs repair.
+Use --diagnose-connections for local checks without downloads or sign-in. Use --prepare-connections to obtain or repair the verified clients and install the x64 runtime if needed. The older --prepare-runtime command only prepares the Analysis Services packages. Use --test-power-bi to open the Windows account chooser. It reports the workspace count without printing account details, tokens or workspace names. The connection checks return 0 when all checks pass and 3 when a component needs attention. An unattended install can return 4 when the application installed successfully but connection setup needs repair.
 
 Open Help > License, paste one D2T3-K1- code or choose Load key file for a single .d2t3 or .txt file, then select Activate. After trial expiry the same controls appear at startup. The CLI accepts one code on standard input with --activate. Both verify offline and show only the last eight serial characters. Windows protects the saved code for your profile. Keep the original for another profile or computer. K1 is perpetual and covers unlimited computers and future versions. Keep the key out of command arguments and logs. The normal CLI does not accept internal test keys.
 ### Versioned JSON commands
@@ -544,7 +560,7 @@ For restricted PCs, an administrator can set D2T_PACKAGE_SOURCE to the absolute 
 - microsoft.analysisservices.adomdclient.19.120.4.nupkg
 - VC_redist.x64.exe (only if the x64 runtime is missing)
 
-The 3.0.3 build accepts the Microsoft x64 redistributable 14.52.37025.0 with SHA-256 7ACA0477C32519E54D888102ECF02495C8C05F83D61858A73BF75958DDC29835. A different revision with the same filename will fail verification. A compatible runtime already installed by IT can also satisfy the check.
+The 3.0.4 build accepts the Microsoft x64 redistributable 14.52.37025.0 with SHA-256 7ACA0477C32519E54D888102ECF02495C8C05F83D61858A73BF75958DDC29835. A different revision with the same filename will fail verification. A compatible runtime already installed by IT can also satisfy the check.
 
 Set the folder before launching setup or the application. The default cache is %LOCALAPPDATA%\Death2Tabular\Clients. D2T_PACKAGE_CACHE can select a different absolute, private, writable parent folder. When DisablePackageDownload is in force, supply the approved offline folder or provision the client cache for each account. Never disable your organization's security controls.
 ### Software updates
@@ -588,7 +604,7 @@ Select Result 2, change a value in the query and run the complete document. When
 ### Identity and output
 Use Query identity to request a role, effective user or CustomData. An effective user must be recognized by the server. On a workgroup PC a local Windows account can fail domain lookup even when direct sign-in works. A failed impersonation attempt does not verify restricted access. The label shows the requested mode. Confirm the effective permissions on an authorized model. Query receipts omit rows and identity values. Export rows uses the displayed sort and filter. You can cancel a large TSV export before it replaces the destination. Treat raw TSV as untrusted text when opening it in a spreadsheet.
 ### Query metadata visibility
-Use the Query identity controls for Roles, Effective user or CustomData. Do not embed those properties in the Server field. Use Load IntelliSense to request metadata for the current query tab. Live query completion does not borrow names from the local model. Changing identity clears result grids and pending exports. A local model already open in the model explorer remains a separate editing session.
+Expand Show connection settings > Query identity and roles for Role, Effective user or CustomData. Do not embed those properties in the Server field. Use Load IntelliSense to request metadata for the current query tab. Live query completion does not borrow names from the local model. Changing identity clears result grids and pending exports. A local model already open in the model explorer remains a separate editing session.
 ### Compare SQL source schema
 1. Open the model and expand Data Sources in TOM Explorer. Right-click the SQL source, then choose Compare SQL source schema. This reads the source metadata for the supported queries. It does not change the SQL tables.
 2. Check the table name above each set of changes. Only additions and type changes starts a new selection without removals or mappings. Clear selection clears mappings as well. Leave any blocked tables out and resolve their source or partition errors first.
