@@ -1,0 +1,338 @@
+{
+  "id": "death2tabular3",
+  "repo": "Death2Tabular3",
+  "repoId": 1505889435,
+  "ownerId": 14352511,
+  "name": "Death 2 Tabular 3",
+  "aliases": [
+    "D2T3",
+    "Tabular 3"
+  ],
+  "platform": "windows-x64",
+  "lifecycle": "public",
+  "manual": ".death2/support.json",
+  "stable": "3.0.4",
+  "versions": [
+    {
+      "label": "3.0.4",
+      "channel": "stable",
+      "commit": "275f285635f8f22f56ea40ab24a6121ca2663168",
+      "tag": "v3.0.4",
+      "date": "2026-12-29"
+    },
+    {
+      "label": "3.0.3",
+      "channel": "stable",
+      "commit": "016dc760b8b88eccc2603c30cc024914ae11548d",
+      "tag": "v3.0.3",
+      "date": "2026-12-27"
+    },
+    {
+      "label": "3.0.2",
+      "channel": "stable",
+      "commit": "077534094f52b9f8b3fac334ac6f9ebea9893416",
+      "tag": "v3.0.2",
+      "date": "2026-12-27"
+    },
+    {
+      "label": "3.0.1",
+      "channel": "stable",
+      "commit": "077534094f52b9f8b3fac334ac6f9ebea9893416",
+      "tag": "v3.0.1",
+      "date": "2026-12-27"
+    },
+    {
+      "label": "3.0.0",
+      "channel": "stable",
+      "commit": "66a8c90ffe7780610d72d35b6bbb917f04fb24b9",
+      "tag": "v3.0.0",
+      "date": "2026-12-23"
+    }
+  ],
+  "documents": [
+    {
+      "id": "install",
+      "title": "Install Tabular 3 on Windows",
+      "keywords": "setup installer Windows x64 profile certificate publisher",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "installation",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/install.md"
+    },
+    {
+      "id": "fabric",
+      "title": "Open a Power BI or Fabric model by workspace name",
+      "keywords": "browse workspaces sign in XMLA permissions missing model",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/fabric.md"
+    },
+    {
+      "id": "impact",
+      "title": "Find report visuals that depend on a measure",
+      "keywords": "report impact scan deletion safe empty matches coverage gaps PBIR dependencies",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/impact.md"
+    },
+    {
+      "id": "unsaved",
+      "title": "Check report impact with unsaved edits",
+      "keywords": "open model compare saved file Double Amount",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/unsaved.md"
+    },
+    {
+      "id": "dependencies",
+      "title": "Follow upstream and downstream dependencies",
+      "keywords": "dependency explorer track selection references measures",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/dependencies.md"
+    },
+    {
+      "id": "rename",
+      "title": "Rename a measure and check references",
+      "keywords": "tree F2 undo redo dependent expressions",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/rename.md"
+    },
+    {
+      "id": "backup",
+      "title": "Recover a folder model from a backup",
+      "keywords": "restore ZIP split table Preserved files recovery",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/backup.md"
+    },
+    {
+      "id": "target",
+      "title": "Choose the correct local report connection",
+      "keywords": "Power BI Desktop port local connections Analysis Services database",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/target.md"
+    },
+    {
+      "id": "run",
+      "title": "Run a Live DAX query with F5",
+      "keywords": "query tab selection current block results target F5",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/run.md"
+    },
+    {
+      "id": "suggestions",
+      "title": "Load IntelliSense for a Live DAX query tab",
+      "keywords": "autocomplete suggestions Ctrl Space missing model names",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/suggestions.md"
+    },
+    {
+      "id": "debug",
+      "title": "Trace a measure offline with the DAX debugger",
+      "keywords": "F11 step into over out back trace selected measure",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/debug.md"
+    },
+    {
+      "id": "ribbon",
+      "title": "Restore a missing Power BI External Tools ribbon entry",
+      "keywords": "Desktop registration setup All accounts manifest troubleshooting",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/ribbon.md"
+    },
+    {
+      "id": "repair",
+      "title": "Repair missing Microsoft connection components",
+      "keywords": "setup preparation incomplete system diagnostics client packages",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/repair.md"
+    },
+    {
+      "id": "updates",
+      "title": "Check for updates and choose when to install",
+      "keywords": "verified downloads install on exit defer interrupted",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/updates.md"
+    },
+    {
+      "id": "about",
+      "title": "Find the installed Tabular 3 version",
+      "keywords": "build About support details diagnostics",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/about.md"
+    },
+    {
+      "id": "activation",
+      "title": "Activate your Tabular 3 license offline",
+      "keywords": "activation license key file production serial",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "licensing",
+      "source": "3.0.4",
+      "scope": {
+        "exact": "3.0.4"
+      },
+      "path": "support/activation.md"
+    },
+    {
+      "id": "menus",
+      "title": "Menus in small windows after resizing",
+      "keywords": "View menus scrolling fix small windows",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "issue",
+      "source": "3.0.4",
+      "scope": {
+        "from": "3.0.2",
+        "through": "3.0.4"
+      },
+      "path": "support/menus.md",
+      "issue": {
+        "code": null,
+        "symptom": "Menus close when a small window is resized",
+        "severity": "unknown",
+        "workaround": null,
+        "affected": [],
+        "fixed": [
+          "3.0.2"
+        ]
+      }
+    },
+    {
+      "id": "connections-303",
+      "title": "Check connection setup in Tabular 3.0.3",
+      "keywords": "Power BI Fabric sign in diagnostics Visual C++ setup",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "release",
+      "source": "3.0.3",
+      "scope": {
+        "exact": "3.0.3"
+      },
+      "path": "support/connections-303.md"
+    },
+    {
+      "id": "upgrade-301",
+      "title": "Upgrade an existing installation to 3.0.1",
+      "keywords": "upgrade from existing scope installer update",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "installation",
+      "source": "3.0.1",
+      "scope": {
+        "exact": "3.0.1"
+      },
+      "path": "support/upgrade-301.md"
+    },
+    {
+      "id": "trace",
+      "title": "Trace Amount Band in the Guided Learning sample",
+      "keywords": "Sales example BIM F11 sample exercise",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "3.0.1",
+      "scope": {
+        "exact": "3.0.1"
+      },
+      "path": "support/trace.md"
+    },
+    {
+      "id": "install-300",
+      "title": "Install Tabular 3.0.0 over a development build",
+      "keywords": "setup installation scope 2.0.347 Windows x64",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "installation",
+      "source": "3.0.0",
+      "scope": {
+        "exact": "3.0.0"
+      },
+      "path": "support/install-300.md"
+    }
+  ]
+}
