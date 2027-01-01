@@ -1,0 +1,1 @@
+Open Tools > Local connections or File > Open from server. For Power BI Desktop, match both the report name and its current port. For Analysis Services, select the default or named instance you intend to use. Choose the database explicitly before continuing.

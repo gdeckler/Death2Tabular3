@@ -1,0 +1,1 @@
+Open Help > About Death 2 Tabular 3 and record the version shown. For a support request, include the model file format and the steps that reproduce the problem. Remove credentials, server names and sensitive model data before sharing diagnostics.
